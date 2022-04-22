@@ -38,6 +38,8 @@ add the following line:
 
 # connect with Netlify
 go to https://app.netlify.com/
+Import Git repository to Netlify
+set branch to deploy -> main
 
 
 # create beta brench
