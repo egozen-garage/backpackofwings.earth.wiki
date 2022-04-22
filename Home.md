@@ -36,11 +36,33 @@ add the following line:
 `/*  /index.html     200`
 
 
+
 # connect with Netlify
 go to https://app.netlify.com/
 Import Git repository to Netlify
 set branch to deploy -> main
 
 
+
+# rename Netlify URL
+change default name to backpackofwings.com
+
+
+
+# sanity cors
+go to sanity project > api
+
+go to CORS origins
+
+add new Netlify URL (backpackofwings.netlify.app)
+
+
 # create beta brench
-git branch beta
+`git branch beta`
+
+`git checkout beta`
+
+
+
+
+
