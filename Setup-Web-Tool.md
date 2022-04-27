@@ -11,7 +11,8 @@ https://github.com/egozen-garage/backpackofwings.com
 # init sanity
 `npm install --global @sanity/cli && sanity init`
 
-
+# edit gitignore file
+Change `/node_modules` to `node_modules`
 
 # install tailwindcss
 
