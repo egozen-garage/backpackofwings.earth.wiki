@@ -3,7 +3,7 @@
 https://github.com/movebank/movebank-api-doc
 
 
-## Detailed description of download interface to build calls to the Movebank database:
+#### Detailed description of download interface to build calls to the Movebank database:
 https://github.com/movebank/movebank-api-doc/blob/master/movebank-api.md
 
 
@@ -19,12 +19,15 @@ individual_id `921563543`
 
 
 ## Examples of accessing the database using HTTP/CSV requests
-get all data from Jonas:
+#### get all data from Jonas
+you need: study_id, local_identifier
 
 `https://www.movebank.org/movebank/service/direct-read?entity_type=event&study_id=10449318&local_identifier=10792907`
 
 
-
-get data form individual_id (921563543) from the last 14 days:
+#### Get event data for a specified time period
+you need: study_id, individual_id, timestamp_start,timestamp_end
 
 `https://www.movebank.org/movebank/service/direct-read?entity_type=event&study_id=10449318&individual_id=921563543&timestamp_start=20220701000000000&timestamp_end=20220714000000000`
+
+Timestamps should be provided in the format yyyyMMddHHmmssSSS
