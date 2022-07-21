@@ -10,6 +10,10 @@ https://github.com/movebank/movebank-api-doc/blob/master/movebank-api.md
 ## Information about Jonas
 study_id `10449318`
 
+tag_local_identifier `3083`
+
+individual_local_identifier `HL457 (3083)`
+
 deployment_id `HL457-3083`
 
 local_identifier `10792907`
