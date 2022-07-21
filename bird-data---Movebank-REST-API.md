@@ -15,6 +15,7 @@ https://github.com/movebank/movebank-api-doc/blob/master/movebank-api.md
       "sensor_id": 10754007,
       "individual_id": 10792907,
 
+tag_local_identifier=3083
 
 ## Examples of accessing the database using HTTP/CSV requests
 #### get all data from Jonas
