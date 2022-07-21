@@ -1,5 +1,5 @@
 
-# Full docoumentation of Movebank REST API
+# Full documentation of Movebank REST API
 https://github.com/movebank/movebank-api-doc
 
 
