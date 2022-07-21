@@ -39,3 +39,8 @@ begin with `https://www.movebank.org/movebank/service/public/json?`
 
 #### Example: Get last 5 entries of all birds
 `https://www.movebank.org/movebank/service/public/json?&study_id=10449318&individual_id=10792907&max_events_per_individual=5&sensor_type=gps`
+
+
+***
+Link to Jonas within Study
+https://www.movebank.org/movebank/service/direct-read?entity_type=event&study_id=10449318&individual_local_identifier=HL457%20%283083%29
