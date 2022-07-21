@@ -44,3 +44,7 @@ begin with `https://www.movebank.org/movebank/service/public/json?`
 ***
 Link to Jonas within Study
 https://www.movebank.org/movebank/service/direct-read?entity_type=event&study_id=10449318&individual_local_identifier=HL457%20%283083%29
+
+
+#### Jonas last 30 days
+'https://www.movebank.org/movebank/service/direct-read?entity_type=event&study_id=10449318&individual_local_identifier=HL457%20%283083%29&sensor_type=gps&event_reduction_profile=EURING_03'
