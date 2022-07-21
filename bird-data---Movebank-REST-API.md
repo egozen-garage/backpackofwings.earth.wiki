@@ -9,7 +9,7 @@ https://github.com/movebank/movebank-api-doc/blob/master/movebank-api.md
 
 ## Information about Jonas
       "study_id": 10449318,
-      "individual_local_identifier": "HL457 (3083)",
+      "individual_local_identifier": "HL457 (3083)", URL Encoding > "HL457%20%283083%29"
       "individual_taxon_canonical_name": "Ciconia ciconia",
       "sensor_type_id": 653,
       "sensor_id": 10754007,
