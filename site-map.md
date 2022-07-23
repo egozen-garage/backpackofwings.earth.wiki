@@ -1,4 +1,4 @@
-
+## sitemap (25 Apr 2022)
 * **Mundane kinship**
   * **Workshop Guidance** single page
     * Short introduction, how it works with card images,
@@ -10,3 +10,11 @@
     * Present as images + present giver's voice recording / text
 
 Legal information ?
+
+
+***
+## sitemap (21 Jul 2022)
+* **Dashboard** Homepage (id=hp_dashboard)
+  * **Workshop Guidance** single page
+* **Archive (Load Memories)** single page (id=sp_archive)
+* **Workshop (Upload Memories)** single page (id=sp_workshop)
