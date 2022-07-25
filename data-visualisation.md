@@ -3,3 +3,37 @@ https://d3js.org/
 https://www.jasondavies.com/animated-bezier/
 
 https://archive.nytimes.com/www.nytimes.com/interactive/2013/09/25/sports/americas-cup-course.html
+
+## D3 tutorial
+https://www.tutorialsteacher.com/d3js
+
+## D3 geo overview
+https://github.com/d3/d3-geo
+
+## D3 and react
+https://wattenberger.com/blog/react-and-d3
+https://pganalyze.com/blog/building-svg-components-in-react#svg-in-react
+https://blog.logrocket.com/data-visualization-in-react-using-react-d3-c35835af16d0/
+
+## D3 overview
+https://wattenberger.com/blog/d3#grabbing-data
+
+
+
+## basic D3 map
+https://d3-graph-gallery.com/graph/backgroundmap_basic.html
+![image](https://user-images.githubusercontent.com/62724253/180723752-bc24cb13-313f-4c91-8c5f-4afa9e5a1d1c.png)
+
+## animated path visualization
+https://observablehq.com/@d3/connected-scatterplot
+![image](https://user-images.githubusercontent.com/62724253/180722591-3f9e859e-d777-4b99-8958-2ed67edc37fa.png)
+
+## world map with dots
+https://observablehq.com/@d3/world-airports?collection=@d3/d3-geo
+![image](https://user-images.githubusercontent.com/62724253/180723154-bd66fd07-4c72-4f0c-81c8-0123d2fabff9.png)
+
+## very well made !
+https://observablehq.com/@fil/how-we-made-waves-of-interest
+https://waves-of-interest.truth-and-beauty.net/
+![image](https://user-images.githubusercontent.com/62724253/180724134-e7977116-4c33-4d46-b937-57bd1f96ffb4.png)
+
