@@ -1,14 +1,16 @@
+# tool for data visualization 
 https://d3js.org/
 
-https://www.jasondavies.com/animated-bezier/
+## D3 geo overview
+https://github.com/d3/d3-geo
 
-https://archive.nytimes.com/www.nytimes.com/interactive/2013/09/25/sports/americas-cup-course.html
+
+
 
 ## D3 tutorial
 https://www.tutorialsteacher.com/d3js
 
-## D3 geo overview
-https://github.com/d3/d3-geo
+
 
 ## D3 and react
 https://wattenberger.com/blog/react-and-d3
@@ -33,12 +35,19 @@ https://observablehq.com/@d3/world-airports?collection=@d3/d3-geo
 ![image](https://user-images.githubusercontent.com/62724253/180723154-bd66fd07-4c72-4f0c-81c8-0123d2fabff9.png)
 
 ## case study: waves of interest
-https://observablehq.com/@fil/how-we-made-waves-of-interest
-
-https://waves-of-interest.truth-and-beauty.net/
+```https://observablehq.com/@fil/how-we-made-waves-of-interest```
+```https://waves-of-interest.truth-and-beauty.net/```
 ![image](https://user-images.githubusercontent.com/62724253/180724134-e7977116-4c33-4d46-b937-57bd1f96ffb4.png)
 ![image](https://user-images.githubusercontent.com/62724253/181201430-db6a13f4-70a6-4603-b2b9-aa7328d0a35b.png)
 
 ## case study: Changes in the Electorate in Key States and Regions
 https://archive.nytimes.com/www.nytimes.com/interactive/2012/11/11/sunday-review/counties-moving.html
 ![image](https://user-images.githubusercontent.com/62724253/181203586-2f82e6a6-3d2a-4359-a544-7cd400cdfe77.png)
+
+## case study: Americas cup course
+https://archive.nytimes.com/www.nytimes.com/interactive/2013/09/25/sports/americas-cup-course.html
+![image](https://user-images.githubusercontent.com/62724253/181206578-fc842a2e-bf62-48f8-a0c4-44cbca53673c.png)
+
+## Animated Bézier Curves
+https://www.jasondavies.com/animated-bezier/
+![image](https://user-images.githubusercontent.com/62724253/181207206-183156e7-9257-4299-a4aa-fe87c67c418a.png)
