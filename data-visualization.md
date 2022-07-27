@@ -1,28 +1,23 @@
 # tool for data visualization 
 https://d3js.org/
 
-## D3 geo overview
+#### D3 geo overview
 https://github.com/d3/d3-geo
 
-
-
-
-## D3 tutorial
+#### D3 tutorial
 https://www.tutorialsteacher.com/d3js
 
-
-
-## D3 and react
+#### D3 and react
 https://wattenberger.com/blog/react-and-d3
 https://pganalyze.com/blog/building-svg-components-in-react#svg-in-react
 https://blog.logrocket.com/data-visualization-in-react-using-react-d3-c35835af16d0/
 
-## D3 overview
+#### D3 overview
 https://wattenberger.com/blog/d3#grabbing-data
 
 
 
-## basic D3 map
+## case study: basic D3 map
 https://d3-graph-gallery.com/graph/backgroundmap_basic.html
 ![image](https://user-images.githubusercontent.com/62724253/180723752-bc24cb13-313f-4c91-8c5f-4afa9e5a1d1c.png)
 
@@ -35,10 +30,11 @@ https://observablehq.com/@d3/world-airports?collection=@d3/d3-geo
 ![image](https://user-images.githubusercontent.com/62724253/180723154-bd66fd07-4c72-4f0c-81c8-0123d2fabff9.png)
 
 ## case study: waves of interest
-```https://observablehq.com/@fil/how-we-made-waves-of-interest```
-```https://waves-of-interest.truth-and-beauty.net/```
-![image](https://user-images.githubusercontent.com/62724253/180724134-e7977116-4c33-4d46-b937-57bd1f96ffb4.png)
+https://waves-of-interest.truth-and-beauty.net/
 ![image](https://user-images.githubusercontent.com/62724253/181201430-db6a13f4-70a6-4603-b2b9-aa7328d0a35b.png)
+
+https://observablehq.com/@fil/how-we-made-waves-of-interest
+![image](https://user-images.githubusercontent.com/62724253/181208259-2724f8b1-3018-45ef-81bb-c86c2bb5a01d.png)
 
 ## case study: Changes in the Electorate in Key States and Regions
 https://archive.nytimes.com/www.nytimes.com/interactive/2012/11/11/sunday-review/counties-moving.html
