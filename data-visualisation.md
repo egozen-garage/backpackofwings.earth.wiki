@@ -34,6 +34,8 @@ https://observablehq.com/@d3/world-airports?collection=@d3/d3-geo
 
 ## very well made !
 https://observablehq.com/@fil/how-we-made-waves-of-interest
+
 https://waves-of-interest.truth-and-beauty.net/
 ![image](https://user-images.githubusercontent.com/62724253/180724134-e7977116-4c33-4d46-b937-57bd1f96ffb4.png)
+![image](https://user-images.githubusercontent.com/62724253/181201430-db6a13f4-70a6-4603-b2b9-aa7328d0a35b.png)
 
