@@ -39,3 +39,6 @@ https://waves-of-interest.truth-and-beauty.net/
 ![image](https://user-images.githubusercontent.com/62724253/180724134-e7977116-4c33-4d46-b937-57bd1f96ffb4.png)
 ![image](https://user-images.githubusercontent.com/62724253/181201430-db6a13f4-70a6-4603-b2b9-aa7328d0a35b.png)
 
+## case study: Changes in the Electorate in Key States and Regions
+https://archive.nytimes.com/www.nytimes.com/interactive/2012/11/11/sunday-review/counties-moving.html
+![image](https://user-images.githubusercontent.com/62724253/181203586-2f82e6a6-3d2a-4359-a544-7cd400cdfe77.png)
