@@ -32,7 +32,7 @@ https://observablehq.com/@d3/connected-scatterplot
 https://observablehq.com/@d3/world-airports?collection=@d3/d3-geo
 ![image](https://user-images.githubusercontent.com/62724253/180723154-bd66fd07-4c72-4f0c-81c8-0123d2fabff9.png)
 
-## very well made !
+## case study: waves of interest
 https://observablehq.com/@fil/how-we-made-waves-of-interest
 
 https://waves-of-interest.truth-and-beauty.net/
