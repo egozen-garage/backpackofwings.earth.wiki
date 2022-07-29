@@ -47,3 +47,8 @@ https://archive.nytimes.com/www.nytimes.com/interactive/2013/09/25/sports/americ
 ## Animated Bézier Curves
 https://www.jasondavies.com/animated-bezier/
 ![image](https://user-images.githubusercontent.com/62724253/181207206-183156e7-9257-4299-a4aa-fe87c67c418a.png)
+
+
+
+# Style D3 SVG
+`https://stackoverflow.com/questions/16265123/resize-svg-when-window-is-resized-in-d3-js`
