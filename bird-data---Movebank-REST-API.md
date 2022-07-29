@@ -23,6 +23,7 @@ tag_local_identifier=3083
 #### Get information about tag sensors in a study
 `https://www.movebank.org/movebank/service/direct-read?entity_type=sensor&tag_study_id=10449318`
 
+
 #### Get study attributes for a sensor in a study
 `https://www.movebank.org/movebank/service/direct-read?entity_type=study_attribute&study_id=10449318&sensor_type_id=653`
 
@@ -61,5 +62,5 @@ begin with `https://www.movebank.org/movebank/service/public/json?`
 #### Jonas last 30 days - show all attributes 
 `https://www.movebank.org/movebank/service/public/json?&study_id=10449318&individual_local_identifiers=HL457%20%283083%29&sensor_type=gps&event_reduction_profile=EURING_03&attributes=all`
 
-
-
+#### Jonas last 30 days - show temperature attributes 
+`https://www.movebank.org/movebank/service/public/json?&study_id=10449318&individual_local_identifiers=HL457%20%283083%29&sensor_type=gps&event_reduction_profile=EURING_03&attributes=eobs_temperature`
