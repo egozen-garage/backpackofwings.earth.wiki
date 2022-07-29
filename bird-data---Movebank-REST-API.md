@@ -14,10 +14,22 @@ https://github.com/movebank/movebank-api-doc/blob/master/movebank-api.md
       "sensor_type_id": 653,
       "sensor_id": 10754007,
       "individual_id": 10792907,
+      "tag_id": 10754006,
 
 tag_local_identifier=3083
 
 ## Examples of accessing the database using HTTP/CSV requests
+
+#### Get information about tag sensors in a study
+`https://www.movebank.org/movebank/service/direct-read?entity_type=sensor&tag_study_id=10449318`
+
+#### Get study attributes for a sensor in a study
+`https://www.movebank.org/movebank/service/direct-read?entity_type=study_attribute&study_id=10449318&sensor_type_id=653`
+
+#### **Get event data with all event-level attributes (>800mb)**
+`https://www.movebank.org/movebank/service/direct-read?entity_type=event&study_id=10449318&attributes=all`
+
+
 #### get all data from Jonas
 you need: study_id, local_identifier
 
