@@ -7,6 +7,9 @@ https://github.com/d3/d3-geo
 #### D3 tutorial
 https://www.tutorialsteacher.com/d3js
 
+select function: http://using-d3js.com/01_04_create_delete_move_elements.html
+
+
 #### D3 and react
 https://wattenberger.com/blog/react-and-d3
 https://pganalyze.com/blog/building-svg-components-in-react#svg-in-react
