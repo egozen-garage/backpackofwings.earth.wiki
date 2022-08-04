@@ -18,7 +18,9 @@ https://blog.logrocket.com/data-visualization-in-react-using-react-d3-c35835af16
 #### D3 overview
 https://wattenberger.com/blog/d3#grabbing-data
 
-
+## Gradient Along Stroke
+`https://bl.ocks.org/mbostock/4163057`
+![image](https://user-images.githubusercontent.com/62724253/182836617-54bb7bde-5c59-44cf-9620-86bfdda71571.png)
 
 ## case study: basic D3 map
 https://d3-graph-gallery.com/graph/backgroundmap_basic.html
