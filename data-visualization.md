@@ -9,6 +9,10 @@ https://www.tutorialsteacher.com/d3js
 
 select function: http://using-d3js.com/01_04_create_delete_move_elements.html
 
+#### draw lines on a geo map
+https://d3-graph-gallery.com/graph/connectionmap_csv.html
+![image](https://user-images.githubusercontent.com/62724253/182888841-657e70ec-9ff7-4656-a621-55f192be7207.png)
+
 
 #### D3 and react
 https://wattenberger.com/blog/react-and-d3
