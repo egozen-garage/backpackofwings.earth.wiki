@@ -13,6 +13,8 @@ select function: http://using-d3js.com/01_04_create_delete_move_elements.html
 https://d3-graph-gallery.com/graph/connectionmap_csv.html
 ![image](https://user-images.githubusercontent.com/62724253/182888841-657e70ec-9ff7-4656-a621-55f192be7207.png)
 
+https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths
+![image](https://user-images.githubusercontent.com/62724253/183218866-a388652b-868e-4200-948a-ac5f50d74614.png)
 
 #### D3 and react
 https://wattenberger.com/blog/react-and-d3
