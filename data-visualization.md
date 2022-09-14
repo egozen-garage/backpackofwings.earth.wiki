@@ -6,6 +6,7 @@ https://github.com/d3/d3-geo
 
 #### D3 tutorial
 https://www.tutorialsteacher.com/d3js
+https://wattenberger.com/blog/react-and-d3
 
 select function: http://using-d3js.com/01_04_create_delete_move_elements.html
 
@@ -59,6 +60,9 @@ https://archive.nytimes.com/www.nytimes.com/interactive/2013/09/25/sports/americ
 https://www.jasondavies.com/animated-bezier/
 ![image](https://user-images.githubusercontent.com/62724253/181207206-183156e7-9257-4299-a4aa-fe87c67c418a.png)
 
+## gradient lines
+https://2019.stateofjs.com/overview/
+![image](https://user-images.githubusercontent.com/62724253/190240881-6ad4a55a-41c2-40a0-95a2-04b595034ad1.png)
 
 
 # Style D3 SVG
