@@ -16,5 +16,6 @@ Legal information ?
 ## sitemap (21 Jul 2022)
 * **Dashboard** Homepage (id=hp_dashboard)
   * **Workshop Guidance** single page
+  * **Impressum** single page
 * **Archive (Load Memories)** single page (id=sp_archive)
 * **Workshop (Upload Memories)** single page (id=sp_workshop)
