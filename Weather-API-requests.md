@@ -21,6 +21,7 @@ relevant data types:
 
 ### [Tommorow](https://tomorrow.io/)
 
+### [openweathermap](https://openweathermap.org/)
 
 ### [Meteomatics](https://www.meteomatics.com/)
 
