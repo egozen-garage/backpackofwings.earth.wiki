@@ -1,5 +1,19 @@
-relevant data types:
+# Set up Weather requests
+## roadmap
+1. server-side api call
+   * setup backend app to implement tasks with `Express.js`
+   * call weather api
+   * save weather data
 
+2. frontend api call
+   * call backend through Express api
+   * receive data
+   * include data in Mapbox
+
+
+
+
+## relevant data types:
 * current country 
 * closest city
 * sunset time
@@ -14,15 +28,9 @@ relevant data types:
 * earthquake risk
 * seismograph data
 
-
-
-
 ## API Services:
-
 ### [Tommorow](https://tomorrow.io/)
-
 ### [openweathermap](https://openweathermap.org/)
-
 ### [Meteomatics](https://www.meteomatics.com/)
 
 * Use: Non-commercial projects
