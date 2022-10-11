@@ -68,3 +68,8 @@ begin with `https://www.movebank.org/movebank/service/public/json?`
 
 #### Jonas last 30 days - show temperature attributes 
 `https://www.movebank.org/movebank/service/public/json?&study_id=10449318&individual_local_identifiers=HL457%20%283083%29&sensor_type=gps&event_reduction_profile=EURING_03&attributes=eobs_temperature`
+
+
+
+#### Jonas latest location
+`https://www.movebank.org/movebank/service/public/json?&study_id=10449318&individual_local_identifiers=HL457%20%283083%29&sensor_type=gps&max_events_per_individual=1&sensor_type=gps`
