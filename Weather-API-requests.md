@@ -43,29 +43,14 @@ core api end point for free: [end points](https://docs.tomorrow.io/reference/dat
 * 15 basic weather parameters, listed below:
 
 
-<html>
-<body>
-<!--StartFragment-->
+## wind 
 
-API parameter | Description
--- | --
-wind_speed_10m:ms | Instantaneous wind speed at 10m above ground
-wind_dir_10m:d | Instantaneous wind direction at 10m above ground in degrees
-wind_gusts_10m_1h:ms | Wind gusts in 10 m in the previous 1h, in Beaufort(bft), kilometers/hour(km/h), knots(kn), meters/second(m/s)
-wind_gusts_10m_24h:ms | Wind gusts in 10 m in the previous 24h, in Beaufort(bft), kilometers/hour(km/h), knots(kn), meters/second(m/s)
-t_2m:C | Instantaneous temperature at 2m above ground in degrees Celsius (C), kelvin (K) or degree Fahrenheit (F)
-t_max_2m_24h:C | Maximum temperature at 2m height in the previous 24h, in degrees Celsius (C), kelvin (K) or degree Fahrenheit (F)
-t_min_2m_24h:C | Minimum temperature at 2m height in the previous 24h, in degrees Celsius (C), kelvin (K) or degree Fahrenheit (F)
-msl_pressure:hPa | Mean sea level pressure in hectopascal (hPa) or pascal (Pa)
-precip_1h:mm | Precipitation accumulated over the past hour in millimeter (equivalent to litres per square meter)
-precip_24h:mm | Precipitation accumulated over the past 24 hours in millimeter (equivalent to litres per square meter)
-weather_symbol_1h:idx | Weather symbol giving an overall impression of the weather state of the past hour. (see this sectionfor more information)
-weather_symbol_24h:idx | Weather symbol giving an overall impression of the weather state of the past 24 hours. (see this section for more information)
-uv:idx | UV index
-sunrise:sql | Sunrise
-sunset:sql | Sunset
+https://github.com/astrosat/windgl
 
-<!--EndFragment-->
-</body>
-</html>
+https://bumbeishvili.medium.com/displaying-wind-map-over-a-live-map-3319003f6312
 
+https://observablehq.com/@cguastini/animated-mapbox-vector-fields-aka-wind-maps
+
+https://blog.mapbox.com/how-i-built-a-wind-map-with-webgl-b63022b5537f
+
+https://www.tomorrow.io/blog/introducing-the-dynamic-wind-layer-from-climacell/
