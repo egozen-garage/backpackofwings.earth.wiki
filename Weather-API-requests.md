@@ -30,6 +30,9 @@
 
 ## API Services:
 ### [Tommorow](https://tomorrow.io/)
+core api end point for free: [end points](https://docs.tomorrow.io/reference/data-layers-core)
+
+
 ### [openweathermap](https://openweathermap.org/)
 ### [Meteomatics](https://www.meteomatics.com/)
 
